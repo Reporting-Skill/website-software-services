@@ -10,17 +10,36 @@ if(enquiryForm){enquiryForm.addEventListener('submit',e=>{e.preventDefault();con
 render();
 
 // Homepage hero slideshow: three different high-resolution workplace photographs.
+// Homepage hero slideshow: three different high-resolution workplace photographs.
 (function(){
- const hero=document.querySelector('.hero-slideshow'); if(!hero)return;
+ const hero=document.querySelector('.hero-slideshow');
+ if(!hero)return;
+
  const imgs=[
   'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=90',
   'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=2000&q=90',
   'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=2000&q=90'
  ];
- const slides=[...hero.querySelectorAll('.hero-slide')]; let current=0;
- slides.forEach((img,i)=>{img.src=imgs[i];img.classList.toggle('active',i===0)});
- window.setInterval(()=>{slides[current].classList.remove('active');current=(current+1)%slides.length;slides[current].classList.add('active')},5200);
+
+ const slides=[...hero.querySelectorAll('.hero-slide')];
+ if(!slides.length)return;
+
+ let current=0;
+
+ slides.forEach((img,i)=>{
+  img.src=imgs[i%imgs.length];
+  img.classList.toggle('active',i===0);
+ });
+
+ if(slides.length>1){
+  window.setInterval(()=>{
+   slides[current].classList.remove('active');
+   current=(current+1)%slides.length;
+   slides[current].classList.add('active');
+  },5200);
+ }
 })();
+
 // Configure the four floating contact shortcuts from config.js.
 (function(){
  const c=window.SHOWCASE_CONFIG||{}; const digits=v=>(v||'').replace(/[^0-9+]/g,'');

@@ -360,3 +360,194 @@
         grid-template-columns: 1fr !important;
     }
 }
+
+
+
+
+/* =====================================
+   UNIVERSAL LARGE FLOATING CONTACT BUTTONS
+   Homepage + all individual demo pages
+===================================== */
+
+/* Individual demo website buttons */
+.contact-dock {
+    position: fixed !important;
+    right: 15px !important;
+    top: 50% !important;
+    bottom: auto !important;
+    left: auto !important;
+    transform: translateY(-50%) !important;
+    z-index: 9999 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 13px !important;
+
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Homepage floating buttons */
+.floating-contact {
+    position: fixed !important;
+    right: 15px !important;
+    top: 50% !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    z-index: 9999 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 13px !important;
+}
+
+/* Round buttons on individual pages */
+.contact-btn {
+    width: 82px !important;
+    height: 82px !important;
+    min-width: 82px !important;
+    min-height: 82px !important;
+
+    padding: 6px !important;
+    border: 3px solid #fff !important;
+    border-radius: 50% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+
+    color: #fff !important;
+    font-size: 12px !important;
+    font-weight: 900 !important;
+    line-height: 1.1 !important;
+
+    box-shadow: 0 7px 22px #0009 !important;
+    cursor: pointer;
+    transition: transform .25s ease, filter .25s ease !important;
+}
+
+/* Round buttons on homepage */
+.float-btn {
+    width: 82px !important;
+    height: 82px !important;
+    min-width: 82px !important;
+    min-height: 82px !important;
+
+    border: 3px solid #fff !important;
+    border-radius: 50% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 4px !important;
+
+    color: #fff !important;
+    line-height: 1.1 !important;
+    box-shadow: 0 7px 22px #0009 !important;
+}
+
+/* Icons */
+.contact-btn span {
+    width: 34px !important;
+    height: 34px !important;
+    display: grid !important;
+    place-items: center !important;
+    font-size: 0 !important;
+}
+
+.contact-btn svg {
+    width: 30px !important;
+    height: 30px !important;
+}
+
+.float-btn span {
+    font-size: 27px !important;
+    font-weight: 900 !important;
+}
+
+/* Labels */
+.contact-btn small,
+.float-btn small {
+    display: block !important;
+    font-size: 11px !important;
+    font-weight: 900 !important;
+    line-height: 1.1 !important;
+    margin-top: 2px !important;
+}
+
+/* Button colours */
+.contact-btn.whatsapp,
+.float-btn.whatsapp {
+    background: linear-gradient(145deg,#22df79,#078747) !important;
+}
+
+.contact-btn.call,
+.contact-btn.phone,
+.float-btn.phone {
+    background: linear-gradient(145deg,#438fff,#1454c4) !important;
+}
+
+.contact-btn.email,
+.float-btn.email {
+    background: linear-gradient(145deg,#ffb747,#df7410) !important;
+}
+
+.contact-btn.youtube,
+.float-btn.youtube {
+    background: linear-gradient(145deg,#ff4545,#d90000) !important;
+}
+
+/* Hover */
+.contact-btn:hover,
+.float-btn:hover {
+    transform: scale(1.09) !important;
+    filter: brightness(1.15) !important;
+}
+
+/* Mobile screens */
+@media(max-width:650px) {
+    .contact-dock,
+    .floating-contact {
+        right: 7px !important;
+        top: 50% !important;
+        bottom: auto !important;
+        left: auto !important;
+        gap: 9px !important;
+    }
+
+    .contact-btn,
+    .float-btn {
+        width: 64px !important;
+        height: 64px !important;
+        min-width: 64px !important;
+        min-height: 64px !important;
+        border-width: 2px !important;
+    }
+
+    .contact-btn span {
+        width: 26px !important;
+        height: 26px !important;
+    }
+
+    .contact-btn svg {
+        width: 24px !important;
+        height: 24px !important;
+    }
+
+    .float-btn span {
+        font-size: 21px !important;
+    }
+
+    .contact-btn small,
+    .float-btn small {
+        font-size: 9px !important;
+    }
+}

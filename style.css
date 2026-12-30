@@ -310,3 +310,50 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+
+
+
+
+
+
+/* UNIVERSAL PHOTO HIGHLIGHTS FIX FOR ALL WEBSITES */
+
+.reveal,
+.reveal.is-visible,
+.photo-highlights {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+.photo-strip {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.photo-tile {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.photo-tile img {
+    display: block !important;
+    width: 100% !important;
+    height: 260px;
+    object-fit: cover;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+@media (max-width: 650px) {
+    .photo-strip {
+        grid-template-columns: 1fr;
+    }
+}

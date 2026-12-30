@@ -316,44 +316,47 @@
 
 
 
-
-
-/* UNIVERSAL PHOTO HIGHLIGHTS FIX FOR ALL WEBSITES */
+/* UNIVERSAL FIX FOR ALL REVEAL PHOTO SECTIONS */
 
 .reveal,
 .reveal.is-visible,
-.photo-highlights {
+.reveal.visible,
+.reveal.active {
     display: block !important;
     opacity: 1 !important;
     visibility: visible !important;
     transform: none !important;
+    animation: none !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
 }
 
-.photo-strip {
+.reveal .photo-strip {
     display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    visibility: visible !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px !important;
     opacity: 1 !important;
+    visibility: visible !important;
 }
 
-.photo-tile {
+.reveal .photo-tile {
     display: block !important;
-    visibility: visible !important;
     opacity: 1 !important;
+    visibility: visible !important;
 }
 
-.photo-tile img {
+.reveal .photo-tile img {
     display: block !important;
     width: 100% !important;
-    height: 260px;
-    object-fit: cover;
-    visibility: visible !important;
+    height: 260px !important;
+    object-fit: cover !important;
     opacity: 1 !important;
+    visibility: visible !important;
 }
 
 @media (max-width: 650px) {
-    .photo-strip {
-        grid-template-columns: 1fr;
+    .reveal .photo-strip {
+        grid-template-columns: 1fr !important;
     }
 }
